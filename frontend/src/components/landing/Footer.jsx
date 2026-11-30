@@ -1,4 +1,5 @@
 import './Footer.css'
+import { USER_GUIDE_URL } from '../../Config/userGuide'
 
 const footerNavigation = [
   { label: 'Beranda', href: '#beranda' },
@@ -38,6 +39,8 @@ function Footer() {
           <div className="footer-v2__nav-col">
             <span className="footer-v2__label">JELAJAHI</span>
             <nav aria-label="Navigasi footer">
+              <a href={USER_GUIDE_URL} target="_blank" rel="noopener noreferrer"
+                aria-label="Panduan Pengguna, terbuka di tab baru">Panduan Pengguna ↗</a>
               {footerNavigation.map((item) => (
                 <a key={item.href} href={item.href}>{item.label}</a>
               ))}

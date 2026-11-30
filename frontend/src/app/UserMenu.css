@@ -72,6 +72,8 @@
 .app-user-menu__summary div span { color: #6c829c; margin-top: 4px; font-size: 12px; }
 .app-user-menu__divider { height: 1px; background: #edf1f6; }
 .app-user-menu__item {
+  box-sizing: border-box;
+  text-decoration: none;
   display: flex;
   align-items: center;
   gap: 12px;

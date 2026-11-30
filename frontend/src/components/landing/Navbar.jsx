@@ -7,6 +7,7 @@ const navigationItems = [
   { label: 'Beranda', id: 'beranda' },
   { label: 'Fitur SIAKAD', id: 'fitur' },
   { label: 'Tentang', id: 'tentang' },
+  { label: 'Panduan', id: 'panduan' },
   { label: 'FAQ', id: 'faq' },
 ]
 

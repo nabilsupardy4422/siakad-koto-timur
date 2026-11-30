@@ -1,0 +1,7 @@
+Cover asli buku panduan SIAKAD, diambil 30 November 2026.
+Sumber: og:image dari halaman Heyzine yang ditentukan pengguna.
+Aset: https://cdnm.heyzine.com/files/r/046470e6a380ccf4d0963dd1ed42c318d1f822522-thumb.jpg
+File lokal: cover.jpg (990 x 1400 px, sekitar 107 KB).
+Cover diperiksa secara visual sebelum ditambahkan; tidak ada data pribadi siswa.
+Gunakan cover asli pengganti pada slot USER_GUIDE_COVER jika edisi diperbarui.
+Sesuaikan width/height pada UserGuideSection.jsx jika rasio gambar berubah.
