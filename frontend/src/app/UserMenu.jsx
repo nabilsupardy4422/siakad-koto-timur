@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/useAuth'
 import ProfilePhotoImage from '../components/profile/ProfilePhotoImage'
 import './UserMenu.css'
+import { USER_GUIDE_URL } from '../Config/userGuide'
 
 function UserIcon() {
   return (
@@ -121,6 +122,14 @@ export default function UserMenu() {
             <UserIcon />
             <span>Profil Saya</span>
           </button>
+
+          <a className="app-user-menu__item" role="menuitem"
+            href={USER_GUIDE_URL} target="_blank" rel="noopener noreferrer"
+            aria-label="Panduan Pengguna, terbuka di tab baru"
+            onClick={() => { setOpen(false); triggerRef.current?.focus() }}>
+            <svg width="18" height="18" aria-hidden="true"><use href="/icons.svg#documentation-icon" /></svg>
+            <span>Panduan Pengguna</span><span aria-hidden="true">↗</span>
+          </a>
 
           <button
             type="button"
